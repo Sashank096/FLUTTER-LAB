@@ -1,8 +1,4 @@
-# FLUTTER-LAB
-# 📱 Flutter Lab
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/Flutter-Learning%20Journey-02569B?style=for-the-badge&logo=flutter&logoColor=white](https://img.shields.io/badge/Flutter-Learning%20Journey-02569B?style=for-the-badge\&logo=flutter\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Programs-02-6C63FF?style=for-the-badge](https://img.shields.io/badge/Programs-02-6C63FF?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Status-In%20Progress-success?style=for-the-badge](https://img.shields.io/badge/Status-In%20Progress-success?style=for-the-badge)"/> \</p>
-
+# 📱 FLUTTER-LAB
 \<p align="center">   \*\*My Hands-on Flutter Development Journey\*\*
 
 Learning Flutter one program at a time. 🚀
@@ -63,16 +59,6 @@ A simple Flutter application that displays the traditional Hello World message u
 
 ---
 
-## 🛠️ Technologies Used
-
-| Technology       | Purpose                |
-| ---------------- | ---------------------- |
-| Flutter          | Mobile App Development |
-| Dart             | Programming Language   |
-| VS Code          | Code Editor            |
-| Android Emulator | Application Testing    |
-| Git & GitHub     | Version Control        |
-
 ## 🚀 How to Run
 
 1. Install Flutter SDK.
@@ -90,26 +76,8 @@ cd my_flutter_app
 flutter run
 \`\`\`
 
-## 📚 What I Learned
-
-- Understanding Flutter application structure.
-- Creating applications using widgets.
-- Building basic user interfaces.
-- Displaying and styling text.
-- Running Flutter applications.
-
-## 🎯 What's Next?
-
-This is just the beginning!
-
-I will continue adding more Flutter practical programs and exploring new concepts as I progress in my mobile application development journey.
-
----
-
 \<p align="center">
 &#x20; \*\*Made with 💙 Flutter & Dart\*\*
-
-Developed by **Sashank Reddy**
 
 \<a href="[https://github.com/Sashank096](https://github.com/Sashank096)">GitHub Profile\</a>
 
