@@ -1,9 +1,4 @@
 # 📱 FLUTTER-LAB
-\<p align="center">   \*\*My Hands-on Flutter Development Journey\*\*
-
-Learning Flutter one program at a time. 🚀
-
-\</p>
 
 ---
 
@@ -59,26 +54,12 @@ A simple Flutter application that displays the traditional Hello World message u
 
 ---
 
-## 🚀 How to Run
 
-1. Install Flutter SDK.
-2. Create a Flutter project:
+<div align="center">
 
-\`\`\`bash
-flutter create my_flutter_app
-cd my_flutter_app
-\`\`\`
+### 💙 Made with Flutter & Dart
 
-3. Copy either program into `lib/main.dart`.
-4. Run the application:
 
-\`\`\`bash
-flutter run
-\`\`\`
+[🌐 Visit My GitHub Profile](https://github.com/Sashank096)
 
-\<p align="center">
-&#x20; \*\*Made with 💙 Flutter & Dart\*\*
-
-\<a href="[https://github.com/Sashank096](https://github.com/Sashank096)">GitHub Profile\</a>
-
-\</p>
+</div>
