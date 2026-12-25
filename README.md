@@ -59,7 +59,7 @@ A beginner-friendly Flutter application displaying student details with an icon 
 **Output Preview:**
 
 - 📄 [View Source Code](./Student%20Profile%20Application.txt)
-- 🖼️ [View Screenshot](./Student%20Profile%20Application.png)
+- 🖼️ [View Screenshot](./Student%20profile%20Application.png)
 
 **Concepts Used:**
 
