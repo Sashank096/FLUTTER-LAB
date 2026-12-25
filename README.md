@@ -54,6 +54,26 @@ A simple Flutter application that displays the traditional Hello World message u
 
 ---
 
+A beginner-friendly Flutter application displaying student details with an icon in a simple and clean user interface.
+
+**Output Preview:**
+
+- 📄 [View Source Code](./Student%20Profile%20Application.txt)
+- 🖼️ [View Screenshot](./Student%20Profile%20Application.png)
+
+**Concepts Used:**
+
+- MaterialApp
+- Scaffold
+- AppBar
+- Center
+- Column
+- Icon
+- SizedBox
+- Text Widget
+- TextStyle
+  
+---
 
 <div align="center">
 
