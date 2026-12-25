@@ -53,6 +53,7 @@ A simple Flutter application that displays the traditional Hello World message u
 - Colors and Styling
 
 ---
+### 🔹 Program 03 – Student Profile Application
 
 A beginner-friendly Flutter application displaying student details with an icon in a simple and clean user interface.
 
