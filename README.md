@@ -82,7 +82,7 @@ A simple Flutter application demonstrating three types of buttons: TextButton, E
 **Output Preview:**
 
 - 📄 [View Source Code](./Button%20Widgets.txt)
-- 🖼️ [View Screenshot](./Button%20Widgets.jpeg)
+- 🖼️ [View Screenshot](./images/Button%20Widgets.jpeg)
 
 **Concepts Used:**
 
